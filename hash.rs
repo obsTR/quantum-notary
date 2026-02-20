@@ -1,1 +1,0 @@
-// Activity for hash.rs
